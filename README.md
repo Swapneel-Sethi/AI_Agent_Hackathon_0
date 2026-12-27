@@ -16,7 +16,7 @@ Nivaaran takes that letter and works the whole case:
 
 Every step streams into a **live agent trace** — planner → specialists → tool calls → reflection — so judges (and citizens) can see exactly how the resolution was produced. A human always files it; the agent prepares a ready-to-file packet.
 
-> 🔗 **Live demo:** <!-- LIVE_LINK -->`https://nivaaran.vercel.app` — *no sign-up, works offline, English + हिंदी*
+> 🔗 **Live demo:** `https://nivaaran-beta.vercel.app` — *no sign-up, works offline, English + हिंदी*
 > 🎬 **Demo video script:** [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md) · 🗺️ **Build plan:** [`docs/PLAN.md`](docs/PLAN.md)
 
 ---

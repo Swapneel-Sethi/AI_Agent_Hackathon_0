@@ -54,7 +54,10 @@ describe('agent end-to-end on demo cases', () => {
     expect(labels).toContain('name mismatch');
     expect(r.audit.missingLabels.join(' ')).toMatch(/income/i);
     expect(r.audit.completeness).toBeLessThan(1);
-    expect(r.parsed.applicationRef).toBeTruthy();
+    expect(r.parsed.applicationRef).toBe('WP-2026-48117');
+    expect(r.letterEn).not.toContain('(Widow Pension (');
+    expect(r.letterEn).not.toContain('Application/Reference No.: Application');
+    expect(r.filingSteps.join(' ')).not.toContain('carryItems');
   });
 
   it('never throws on empty/garbage input', () => {
