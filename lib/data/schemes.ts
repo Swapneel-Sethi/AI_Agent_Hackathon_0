@@ -94,7 +94,7 @@ export const SCHEMES: Scheme[] = [
     ],
     filingSteps: [
       'File free on CPGRAMS (pgportal.gov.in) selecting the State Social Welfare / Pension department, OR submit a written appeal to the District Social Welfare Officer.',
-      'Attach the appeal letter generated here plus every document listed in “carryItems”.',
+      'Attach the appeal letter generated here plus every document in the carry list below.',
       'Ask for a diary/receipt number and note it — quote it in every follow-up.',
       'If there is no response in 30 days, escalate on CPGRAMS with the receipt number and request a speaking order.',
     ],

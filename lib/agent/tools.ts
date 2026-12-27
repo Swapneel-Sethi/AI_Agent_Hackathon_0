@@ -50,8 +50,13 @@ export function parseRejectionLetter(input: CaseInput): ParsedLetter {
     by = d.by;
   }
 
+  const refCandidate = text.match(
+    /(?:application|app\.?|ref\.?|reference|id)\s*(?:no\.?|number|id)?\s*[:#]\s*([A-Z0-9][A-Z0-9/-]{5,24})/i,
+  );
   const refMatch =
-    text.match(/(application|app\.?|ref\.?|reference|id)\s*(no\.?|number|id)?\s*[:#-]?\s*([A-Z0-9/-]{6,20})/i);
+    refCandidate && /\d/.test(refCandidate[1]) && !/^(application|applicant)$/i.test(refCandidate[1])
+      ? refCandidate
+      : null;
   const dateMatch = text.match(/(\d{1,2}[\s/-]\d{1,2}[\s/-]\d{2,4})/);
   const lines = text.split('\n').map((l) => l.trim()).filter(Boolean);
   const nameLine = lines.find((l) => /^(name|applicant|shri|smt|mr|ms|miss)\b/i.test(l));
@@ -66,7 +71,7 @@ export function parseRejectionLetter(input: CaseInput): ParsedLetter {
     scheme,
     schemeDetectedBy: by,
     applicantNameFound: nameLine ? nameLine.replace(/^(name|applicant)\s*[:\-]\s*/i, '').trim() : null,
-    applicationRef: refMatch ? refMatch[3].trim() : null,
+    applicationRef: refMatch ? refMatch[1].trim() : null,
     authorityFound: null,
     rejectionDateFound: dateMatch ? dateMatch[1] : null,
     evidenceLines,

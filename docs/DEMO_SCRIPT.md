@@ -1,7 +1,7 @@
 # 🎬 NIVAARAN — 3-Minute Demo Video Script
 
 **Hard limit: 3:00. Target runtime: 2:45.** Record at 1080p, zoom browser to 110%, captions ON.
-Live link: <!-- LIVE_LINK -->https://nivaaran.vercel.app
+Live link: https://nivaaran-beta.vercel.app
 
 ## Before you hit record (2-min checklist)
 - [ ] Open `/agent?case=pension` in a fresh tab — hero case should auto-run. Reset animation by re-clicking the case.
@@ -26,7 +26,7 @@ Live link: <!-- LIVE_LINK -->https://nivaaran.vercel.app
 ## On-screen end card (last 5 seconds, also in description)
 ```
 NIVAARAN — resolved, not answered.
-Live: https://nivaaran.vercel.app
+Live: https://nivaaran-beta.vercel.app
 GitHub: https://github.com/Swapneel-Sethi/AI_Agent_Hackathon_0
 Cosmicraft Labs AI Agent Hackathon 2026
 ```

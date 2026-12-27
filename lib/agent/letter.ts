@@ -29,11 +29,11 @@ District: ${input.district || '__________'}, ${input.state || '__________'}
 Date: ${formatDateLong(todayISO())}
 Place: ${place(input)}
 
-Subject: Appeal against rejection of ${scheme.name} application${ref}
+Subject: Appeal against rejection of my ${scheme.shortName} application${ref}
 
 Respected Sir/Madam,
 
-I, ${name}, had applied for ${scheme.shortName} (${scheme.name}). My application was rejected${parsed.rejectionDateFound ? ` around ${parsed.rejectionDateFound}` : ''}. I respectfully request reconsideration on the following grounds:
+I, ${name}, had applied for ${scheme.name}. My application was rejected${parsed.rejectionDateFound ? ` around ${parsed.rejectionDateFound}` : ''}. I respectfully request reconsideration on the following grounds:
 
 ${grounds}
 
@@ -75,7 +75,7 @@ export function draftLetterHi(
 
 महोदय,
 
-मैं, ${name}, ने ${scheme.shortName} (${scheme.name}) के लिए आवेदन किया था। मेरा आवेदन निरस्त${parsed.rejectionDateFound ? ` (${parsed.rejectionDateFound} के आसपास)` : ''} कर दिया गया। मैं विनम्रतापूर्वक निम्न आधारों पर पुनर्विचार का अनुरोध करता/करती हूँ:
+मैं, ${name}, ने ${scheme.name} के लिए आवेदन किया था। मेरा आवेदन निरस्त${parsed.rejectionDateFound ? ` (${parsed.rejectionDateFound} के आसपास)` : ''} कर दिया गया। मैं विनम्रतापूर्वक निम्न आधारों पर पुनर्विचार का अनुरोध करता/करती हूँ:
 
 ${grounds}
 
